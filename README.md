@@ -3,6 +3,9 @@
 Bienvenue sur le projet **KDrama Hub** !
 Ceci est une application web pour explorer des K-dramas, construite avec React et Vite.
 
+![Enregistrement2026-03-01203814-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/941259c8-255f-45f9-9e2d-78e320fa1309)
+
+
 ## Prérequis
 
 Avant de pouvoir lancer ce projet, vous devez avoir d'installé sur votre machine :
